@@ -7,6 +7,13 @@
     }
   },
   {
+    "version": "1.1.0",
+    "url": "https://downloads.apache.org/maven/mvnd/1.1.0/maven-mvnd-1.1.0-windows-amd64.zip",
+    "checksums": {
+      "SHA-512": "b3ab9bc369204c9ad50d02a5bf190b7c478ea4b2752cfb57a395f5e0bfaa7032a4a9ae4620adfbb8481e57c0d6e8609e6a52289bf3164b3f26ec5455dd851575"
+    }
+  },
+  {
     "version": "2.0.0-rc-3",
     "url": "https://downloads.apache.org/maven/mvnd/2.0.0-rc-3/maven-mvnd-2.0.0-rc-3-windows-amd64.zip",
     "checksums": {
